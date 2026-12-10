@@ -7,7 +7,9 @@
 
 > A lightweight, evidence-oriented adoption profile for software substantially built or maintained by AI coding agents.
 
-**Status:** Released — current release on the [releases page](https://github.com/MosslandOpenDevs/agentic-assurance-profile/releases)<br>
+> **Archived (December 2026).** This profile is no longer developed. Mossland used it on four of its own repositories from July to December 2026 and retired continuous validation there in December 2026: after the initial adoption review, keeping the registers current on every change cost more than the checks caught. The profile text, schemas, validator and releases stay available as a reference, and existing pins to a release commit keep resolving.
+
+**Status:** Archived (2026-12) — last release on the [releases page](https://github.com/MosslandOpenDevs/agentic-assurance-profile/releases)<br>
 **Repository:** `MosslandOpenDevs/agentic-assurance-profile`<br>
 **Current maturity:** reference profile, not a certification scheme
 

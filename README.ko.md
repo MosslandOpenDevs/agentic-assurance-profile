@@ -9,7 +9,9 @@
 
 > AI 코딩 에이전트가 상당 부분을 만들거나 유지보수하는 소프트웨어를 위한, 가볍고 증거 중심적인 채택 프로필입니다.
 
-**상태:** 릴리스됨 — 최신 릴리스는 [릴리스 페이지](https://github.com/MosslandOpenDevs/agentic-assurance-profile/releases) 참조<br>
+> **보관 안내 (2026년 12월).** 이 프로필은 더 개발하지 않습니다. 모스랜드는 2026년 7월부터 12월까지 자체 저장소 네 곳에 적용했고, 12월에 상시 검증을 끝냈습니다. 첫 도입 검토 이후에는 변경마다 레지스터를 맞추는 비용이 검사가 잡아내는 것보다 컸습니다. 프로필 본문, 스키마, 검증기, 릴리스는 참고용으로 남아 있으며, 릴리스 커밋에 고정한 기존 참조는 계속 동작합니다.
+
+**상태:** 보관됨 (2026-12) — 마지막 릴리스는 [릴리스 페이지](https://github.com/MosslandOpenDevs/agentic-assurance-profile/releases) 참조<br>
 **저장소:** `MosslandOpenDevs/agentic-assurance-profile`<br>
 **현재 성숙도:** 참조 프로필이며 인증 제도가 아님
 
